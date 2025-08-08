@@ -1,0 +1,1 @@
+copy H:\01\UEIni\bin\Debug\net9.0\UEIni.dll G:\pak\lib
