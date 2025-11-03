@@ -39,8 +39,6 @@ namespace UE
             // 删除所有存在的Key
             sect.Lines.RemoveAll(x => String.Compare(x.Key, key, StringComparison.OrdinalIgnoreCase) == 0);
             sect.Lines.Add(new ConfigLine(ConfigLineAction.Set, key, value));
-            FileReference.MakeWriteable(_fileRef);
-            _configFile.Write(_fileRef);
         }
 
         public void DelKey(string section, string key)
